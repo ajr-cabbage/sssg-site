@@ -1,4 +1,4 @@
-/* Shitty Default Theme */
+/* Tokyo Night Theme */
 * {
   margin: 0;
   padding: 0;
@@ -6,32 +6,34 @@
 }
 
 :root {
-  --sd-bg: #292825;
-  --sd-surface: #41423b;
-  --sd-overlay: #586e75;
-  --sd-text: #dbdbcc;
-  --sd-muted: #9983c9;
-  --sd-green: #a0b400;
-  --sd-yellow: #c59900;
-  --sd-yellow-dark: #dedda6;
-  --sd-violet: #6c71c4;
+  --tn-bg: #1a1b26;
+  --tn-surface: #16161e;
+  --tn-overlay: #202330;
+  --tn-text: #a9b1d6;
+  --tn-muted: #787c99;
+  --tn-code: #9ece6a;
+  --tn-title: #e0af68;
+  --tn-title-muted: #ff9e64;
+  --tn-accent: #7dcfff;
+  --tn-accent-alt: #bb9af7;
+  --tn-border: #101014;
 
-  --color-bg: var(--sd-bg);
-  --color-surface: var(--sd-surface);
-  --color-overlay: var(--sd-bg);
-  --color-text: var(--sd-text);
-  --color-text-muted: var(--sd-muted);
-  --color-accent: var(--sd-violet);
-  --color-accent-alt: var(--sd-violet);
-  --color-code: var(--sd-green);
-  --color-title: var(--sd-yellow);
-  --color-title-muted: var(--sd-yellow-dark);
-  --color-border: var(--sd-overlay);
+  --color-bg: var(--tn-bg);
+  --color-surface: var(--tn-surface);
+  --color-overlay: var(--tn-overlay);
+  --color-text: var(--tn-text);
+  --color-text-muted: var(--tn-muted);
+  --color-accent: var(--tn-accent);
+  --color-accent-alt: var(--tn-accent-alt);
+  --color-code: var(--tn-code);
+  --color-title: var(--tn-title);
+  --color-title-muted: var(--tn-title-muted);
+  --color-border: var(--tn-border);
   --title-bar-height: 56px;
 }
 
 body {
-  font-family: 'Zed Mono', 'Lilex', 'IBM Plex Mono', monospace;
+  font-family: 'JetBrains Mono', 'Fira Code', 'IBM Plex Mono', monospace;
   background-color: var(--color-bg);
   color: var(--color-text);
   line-height: 1.6;
