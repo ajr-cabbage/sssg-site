@@ -171,6 +171,20 @@ ol ol {
     color: var(--color-code);
 }
 
+table {
+    border-collapse: collapse; /* Merges adjacent cell borders into a single line */
+    width: 100%;
+}
+
+table, th, td {
+    border: 1px solid #333;    /* Sets thickness, style, and color */
+}
+
+th, td {
+    padding: 8px 12px;         /* Adds breathing room inside cells */
+    text-align: left;
+}
+
 /* Footer */
 .footer {
   text-align: center;
