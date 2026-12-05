@@ -1,4 +1,4 @@
-# Welcome to _*SSSG*_
+# Welcome to ![SSSG](/assets/shitty-logo.svg)
 The Small, Shitty, (Static) Site Generator
 
 ## The Problem With The Internet
