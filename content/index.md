@@ -21,3 +21,6 @@ The first website will be served on localhost on http. As you learn more, wire i
 
 ## Getting Started
 Check out the README, documentation and tutorials listed on the left. I dare you to make a site uglier than this.
+
+## Contribute
+Check it out on [github](https://github.com/ajr-cabbage/sssg)

@@ -32,7 +32,7 @@
 <li>goldmark - <code>go get github.com/yuin/goldmark</code></li>
 </ul>
 </li>
-<li>Clone the repo and <code>go build .</code></li>
+<li>Clone the repo <code>cd src/&quot;</code> and <code>go build -o ~go/bin/sssg</code></li>
 <li>See 'Configuration' for first time setup</li>
 </ul>
 <h2>Usage</h2>
@@ -45,8 +45,7 @@
 </li>
 <li><code>sssg build</code>
 <ul>
-<li>no flags - build all markdown in the content directory</li>
-<li><code>-f &lt;filename.md&gt;</code> - build only the specified markdown file</li>
+<li>build all markdown in the content directory</li>
 </ul>
 </li>
 <li><code>sssg config</code>
@@ -59,12 +58,11 @@
 <ul>
 <li>no flags - serve your target directory over http on the port specified in config.json</li>
 <li><code>-p &lt;port-num&gt;</code> - override the default port</li>
-<li><code>-d</code> - start server deteched from current shell session</li>
 </ul>
 </li>
 <li><code>ssssg theme</code>
 <ul>
-<li>&lt;theme-name.css&gt; - change themes live - no server restart requried</li>
+<li><code>&lt;theme-name&gt;</code> - change themes live - no server restart requried</li>
 </ul>
 </li>
 <li><code>sssg help &lt;command&gt;</code>
@@ -82,6 +80,7 @@
 <li>&quot;assets_path&quot; - directory for images and other content</li>
 <li>&quot;template_path&quot; - directory for html templates</li>
 <li>&quot;theme_path&quot; - css directory to use</li>
+<li>&quot;base_path&quot; - url path prefix</li>
 <li>&quot;theme&quot; - css file</li>
 <li>&quot;port&quot; - default http port</li>
 </ul>
